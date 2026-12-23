@@ -17,4 +17,7 @@ not kept in git.
 Nothing shown here may claim more than the app does today, except Sideflow, which the founder chose to show as available ahead of its release. Until 0.1.0 is released there is no download button, only a
 link to the test builds on GitHub Releases.
 
-Copyright (c) 2026 Ghassen Bargougui. All rights reserved.
+## Licence
+
+Open source under the [MIT License](LICENSE), © 2026 Ghassen Bargougui. The Nunito font in `public/fonts/` keeps its own
+licence, the SIL Open Font License (`public/fonts/OFL.txt`).
